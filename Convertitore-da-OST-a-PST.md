@@ -1,0 +1,3 @@
+Nome della soluzione principale di KDETools Convertitore da OST a PST, puoi convertire file di dati OST singoli o numerosi in PST. strumento online di conversione da ost a pst gratuito e illimitato importa rapidamente tutti i formati di file OST, visualizza in anteprima il loro contenuto e quindi migra i dati OST in un file PST, Office 365, server Live Exchange, Gmail, OLM, NSF, EMLX, vCal, vCard, EML, MSG, HTML, Zimbra, PDF, MBOX e così via. Lo strumento per la versione completa del convertitore da ost a pst divide facilmente file PST di grandi dimensioni in piccole parti.......
+
+https://www.kdetools.com/support/kb/how-to-fix-ost-file-is-in-use-and-cannot-be-accessed.html
