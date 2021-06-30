@@ -1,0 +1,3 @@
+ Le logiciel de conversion gratuit et illimité d'ost en pst convertit facilement l'ost en pst gratuit en ligne. Cette version complète du logiciel de conversion ost en pst convient à toutes les versions de MS Outlook et de Windows OS. Ce logiciel de conversion de fichiers OST a une interface simple avec des étapes explicites. Le logiciel de conversion OST en PST est utilisé pour migrer les e-mails, messages, brouillons, tâches, notes et journaux des éléments de boîte aux lettres OST. Les utilisateurs peuvent facilement utiliser sa version d'essai gratuite et exporter 30 éléments/dossier ........
+
+https://www.kdetools.com/ost/fr/
