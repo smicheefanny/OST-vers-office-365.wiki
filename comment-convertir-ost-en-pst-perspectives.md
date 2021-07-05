@@ -1,0 +1,3 @@
+Le logiciel KDETools OST to PST Converter possède d'excellentes fonctionnalités qui le rendent différent des autres logiciels. L'outil de conversion OST en PST est très fiable, vous pouvez donc lui faire confiance pour transférer les données de la boîte aux lettres OST ainsi que les propriétés des métadonnées telles que To, Cc, Bcc, From, Date, Time, Subject et Object ...... .
+
+**[comment convertir ost en pst perspectives](https://www.kdetools.com/ost/fr/)**
