@@ -1,0 +1,4 @@
+Experimente o conversor de OST para PST para exportar arquivos OST únicos e múltiplos em novos arquivos PST do Outlook. Você deve converter esses arquivos OST em arquivos PST para acessar os dados no cliente de e-mail MS Office Outlook. O pacote de conversão de arquivos OST é o melhor programador para converter arquivos OST em formatos PST e migrar todos os e-mails, conteúdos, calendários e outros itens, mantendo a caixa de correio original e o layout da pasta. Este pacote pode traduzir arquivos OST para uma variedade de formatos de arquivo, incluindo PST, vCard, vCal, Gmail, Office 365, servidor de troca ao vivo, zimbra, MBOX, EML, EMLX, NSF, HTML, PDF, OLM e etc. como bem como exportar dados EML diretamente para o Office 365 ......
+Conversor OST para PST
+
+**[como converter ost para pst](https://www.kdetools.com/ost/pt/)**
